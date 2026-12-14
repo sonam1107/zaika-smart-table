@@ -10,6 +10,27 @@ split the bill and pay. Staff see a live floor map. Admin manages the menu and p
 
 **Tech:** React (Vite) + React Router, Node.js + Express, Socket.io (live updates), JSON file database.
 
+## Screenshots
+
+**Customer (phone, opened by scanning the table QR code)**
+
+| Menu | Dish options | Cart |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/1-customer-menu.png" width="230" alt="Menu with categories and search"> | <img src="docs/screenshots/2-dish-options.png" width="230" alt="Dish popup with allergens, spice level and size"> | <img src="docs/screenshots/3-cart.png" width="230" alt="Cart with quantities and total"> |
+
+| Call waiter | Bill: split, tip, pay |
+|:---:|:---:|
+| <img src="docs/screenshots/4-call-waiter.png" width="230" alt="Call waiter, water, napkins or bill"> | <img src="docs/screenshots/5-bill-split-tip.png" width="230" alt="Bill with split, tip and UPI, cash or card"> |
+
+**Staff and admin**
+
+| Staff: live floor map | Admin: menu + table QR codes |
+|:---:|:---:|
+| <img src="docs/screenshots/6-staff-live.png" width="360" alt="Staff screen with live floor map, waiter calls, payment to confirm and kitchen orders"> | <img src="docs/screenshots/7-admin-qr.png" width="300" alt="Admin screen to add and delete dishes, with a QR code for every table"> |
+
+The staff screen updates instantly (Socket.io) when a customer orders, calls the waiter or asks to pay.
+A bill is only marked paid after staff press **Payment received**.
+
 ## Run on your computer (localhost)
 
 You need Node.js 18 or newer.
@@ -58,6 +79,7 @@ Host it on Render, Railway or a VPS. Set `STAFF_PASSWORD` there.
     server/index.js        all APIs, live updates, data.json database
     client/src/pages/      Customer, Staff, Admin, Login screens
     client/src/api.js      helper for talking to the server
+    docs/screenshots/      images used in this README
 
 ## Planned next
 
